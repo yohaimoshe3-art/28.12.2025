@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.2.9">
+  <diagram name="‫עמוד-1‬" id="1G0wz_D8aaM-Z8iH9ftI">
+    <mxGraphModel dx="872" dy="1642" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-41" edge="1" parent="1" source="oo6HB9R8mzcYq1zNekXD-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="oo6HB9R8mzcYq1zNekXD-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-18" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="SRART" vertex="1">
+          <mxGeometry height="60" width="80" x="160" y="-330" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-19" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="STOP" vertex="1">
+          <mxGeometry height="60" width="80" x="160" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-26" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;RUNNING&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;OUTPUT &quot;Good Evening&quot;&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="180" x="480" y="-330" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-35" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="time-now&amp;gt; 16:00?" vertex="1">
+          <mxGeometry height="100" width="130" x="135" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-51" edge="1" parent="1" source="oo6HB9R8mzcYq1zNekXD-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="oo6HB9R8mzcYq1zNekXD-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="-30" />
+              <mxPoint x="200" y="-30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-36" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.document2;whiteSpace=wrap;size=0.25;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&quot;Good evening&quot;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="20" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-52" edge="1" parent="1" source="oo6HB9R8mzcYq1zNekXD-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="oo6HB9R8mzcYq1zNekXD-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="-30" />
+              <mxPoint x="200" y="-30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-37" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.document2;whiteSpace=wrap;size=0.25;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&quot;Good morning&quot;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="314" y="-120" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-39" edge="1" parent="1" source="oo6HB9R8mzcYq1zNekXD-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="oo6HB9R8mzcYq1zNekXD-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-45" connectable="0" parent="oo6HB9R8mzcYq1zNekXD-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;YES&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4857" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-40" edge="1" parent="1" source="oo6HB9R8mzcYq1zNekXD-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="oo6HB9R8mzcYq1zNekXD-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oo6HB9R8mzcYq1zNekXD-44" connectable="0" parent="oo6HB9R8mzcYq1zNekXD-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.2966" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
